@@ -62,6 +62,7 @@ A Python project focused on sports injury prediction using the CRISP-DM methodol
 🌐 Connect With Me
 
 💼 [LinkedIn](https://www.linkedin.com/in/atrin-aazami-130402429)
+
 💻 [GitHub](https://github.com/atrinaazami-maker)
 
 ⸻
