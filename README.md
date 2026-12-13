@@ -55,14 +55,14 @@ Sports Injury Prediction
 
 A Python project focused on sports injury prediction using the CRISP-DM methodology.
 
-View Project on GitHub⁠￼
+🔗 [View Project on GitHub](https://github.com/atrinaazami-maker/Sport_injury_prediction)
 
 ⸻
 
 🌐 Connect With Me
 
-* 💼 LinkedIn⁠￼
-* 💻 GitHub⁠￼
+💼 [LinkedIn](https://www.linkedin.com/in/atrin-aazami-130402429)
+💻 [GitHub](https://github.com/atrinaazami-maker)
 
 ⸻
 
