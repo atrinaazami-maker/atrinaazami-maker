@@ -1,16 +1,73 @@
-## Hi there 👋
+👋 Hi, I’m Atrin Aazami!
 
-<!--
-**atrinaazami-maker/atrinaazami-maker** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Mathematics Student | Python Learner | Aspiring Computer Engineer
 
-Here are some ideas to get you started:
+I’m a high school student at Farzanegan 3, studying Mathematics and exploring the world of programming, technology, and computer science.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I’m passionate about learning new skills, solving problems, and working on projects that help me grow.
+
+⸻
+
+💡 About Me
+
+* 🎓 Mathematics student at Farzanegan 3.
+* 🐍 Learning Python and improving my programming skills.
+* 📊 Familiar with working with NumPy and Pandas libraries.
+* 🧠 Interested in Data Mining and Data Analysis.
+* 🌐 Interested in Website Design and Web Technologies.
+* 🥋 Practicing Taekwondo and developing discipline and consistency.
+* 🌍 English Language: B1 (Intermediate).
+
+⸻
+
+🛠️ Skills & Technologies
+
+Programming
+
+* Python
+
+Python Libraries
+
+* NumPy
+* Pandas
+
+Development Tools
+
+* Visual Studio Code
+* Git
+* GitHub
+
+⸻
+
+🎯 My Goals
+
+My goal is to continuously improve my English language skills and expand my knowledge of programming, computer science, and modern technologies.
+
+I enjoy exploring new tools, learning different technologies, and gaining practical experience through personal projects.
+
+I’m always looking for opportunities to learn, grow, and challenge myself.
+
+⸻
+
+🚀 Featured Project
+
+Sports Injury Prediction
+
+A Python project focused on sports injury prediction using the CRISP-DM methodology.
+
+View Project on GitHub⁠￼
+
+⸻
+
+🌐 Connect With Me
+
+* 💼 LinkedIn⁠￼
+* 💻 GitHub⁠￼
+
+⸻
+
+✨ A Little Note
+
+Thank you for taking the time to visit my profile!
+
+Every line of code is another step toward learning something new. 💻🌱
